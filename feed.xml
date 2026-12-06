@@ -4,10 +4,17 @@
     <title>SEO Masters &amp; Programmatic Growth Hub</title>
     <link>https://seo-growth-hackers-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 08:08:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:33:46 GMT</lastBuildDate>
     <atom:link href="https://seo-growth-hackers-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: r/analytics Search Console &amp; GA4 (Reddit)</title>
+      <link>https://www.reddit.com/r/analytics/</link>
+      <guid isPermaLink="false">https://seo-growth-hackers-hub.netlify.app/#seo-growth-hackers-hub-reddit-13-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 09:33:46 GMT</pubDate>
+      <description>Newly verified community added to SEO Masters &amp; Programmatic Growth Hub: Google Search Console performance analysis, CTR anomalies, query cannibalization, and GA4 event tracking.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/growthhacking Programmatic Scaling (Reddit)</title>
       <link>https://www.reddit.com/r/growthhacking/</link>
       <guid isPermaLink="false">https://seo-growth-hackers-hub.netlify.app/#seo-growth-hackers-hub-reddit-12-2026-12-02</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://seo-growth-hackers-hub.netlify.app/#seo-growth-hackers-hub-discord-20261102-1-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 06:01:00 GMT</pubDate>
       <description>Newly verified community added to SEO Masters &amp; Programmatic Growth Hub: Friendly web development and programming community covering modern web stacks, design, and career growth.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/cpp High Performance Systems (Reddit)</title>
-      <link>https://www.reddit.com/r/cpp/</link>
-      <guid isPermaLink="false">https://seo-growth-hackers-hub.netlify.app/#seo-growth-hackers-hub-reddit-20261101-1-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 09:07:02 GMT</pubDate>
-      <description>Newly verified community added to SEO Masters &amp; Programmatic Growth Hub: Discussions on modern C++ (C++17/20/23), memory models, template metaprogramming, and graphics pipelines.</description>
     </item>
   </channel>
 </rss>
