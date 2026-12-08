@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/PPC Search Arbitrage",
+    "platform": "Reddit",
+    "category": "Paid Search",
+    "memberCount": "180,000+ members",
+    "description": "Integrating Google Search organic insights with Google Ads search term reports to identify high-converting keywords.",
+    "joinUrl": "https://www.reddit.com/r/PPC/",
+    "tags": [
+      "ppc",
+      "keywords",
+      "serp",
+      "googleads"
+    ],
+    "id": "seo-growth-hackers-hub-reddit-15",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "title": "r/GoogleSearchConsole Official Signals",
     "platform": "Reddit",
     "category": "GSC Webmaster",
@@ -15,7 +34,7 @@
     "id": "seo-growth-hackers-hub-reddit-14",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -1200,24 +1219,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/PPC Search Arbitrage",
-    "platform": "Reddit",
-    "category": "Paid Search",
-    "memberCount": "180,000+ members",
-    "description": "Integrating Google Search organic insights with Google Ads search term reports to identify high-converting keywords.",
-    "joinUrl": "https://www.reddit.com/r/PPC/",
-    "tags": [
-      "ppc",
-      "keywords",
-      "serp",
-      "googleads"
-    ],
-    "id": "seo-growth-hackers-hub-reddit-15",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "SEO Signals Lab Discord Server",
