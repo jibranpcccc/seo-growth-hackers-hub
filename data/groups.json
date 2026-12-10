@@ -1,5 +1,24 @@
 [
   {
+    "title": "Agency & SEO Operations Discord",
+    "platform": "Discord",
+    "category": "Technical Architecture",
+    "memberCount": "32,000+ members",
+    "description": "Server for technical SEO specialists discussing robots.txt, canonicalization, hreflang tags, and Edge SEO implementations.",
+    "joinUrl": "https://discord.gg/agency",
+    "tags": [
+      "techseo",
+      "discord",
+      "robots",
+      "canonical"
+    ],
+    "id": "seo-growth-hackers-hub-discord-17",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "title": "SEO Signals Lab Discord Server",
     "platform": "Discord",
     "category": "SEO Testing",
@@ -15,7 +34,7 @@
     "id": "seo-growth-hackers-hub-discord-16",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1238,24 +1257,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Agency & SEO Operations Discord",
-    "platform": "Discord",
-    "category": "Technical Architecture",
-    "memberCount": "32,000+ members",
-    "description": "Server for technical SEO specialists discussing robots.txt, canonicalization, hreflang tags, and Edge SEO implementations.",
-    "joinUrl": "https://discord.gg/agency",
-    "tags": [
-      "techseo",
-      "discord",
-      "robots",
-      "canonical"
-    ],
-    "id": "seo-growth-hackers-hub-discord-17",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Business & Growth Marketing Discord",
