@@ -4,10 +4,17 @@
     <title>SEO Masters &amp; Programmatic Growth Hub</title>
     <link>https://seo-growth-hackers-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 06:01:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:45:06 GMT</lastBuildDate>
     <atom:link href="https://seo-growth-hackers-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: The Coding Den WebDev Discord (Discord)</title>
+      <link>https://discord.gg/code</link>
+      <guid isPermaLink="false">https://seo-growth-hackers-hub.netlify.app/#seo-growth-hackers-hub-discord-19-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 08:45:06 GMT</pubDate>
+      <description>Newly verified community added to SEO Masters &amp; Programmatic Growth Hub: Front-end and full-stack developers discussing fast modern web architecture (Next.js, Astro, Hugo) for SEO.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Business &amp; Growth Marketing Discord (Discord)</title>
       <link>https://discord.gg/business</link>
       <guid isPermaLink="false">https://seo-growth-hackers-hub.netlify.app/#seo-growth-hackers-hub-discord-18-2026-12-14</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://seo-growth-hackers-hub.netlify.app/#seo-growth-hackers-hub-forum-20261110-1-2026-11-10</guid>
       <pubDate>Tue, 10 Nov 2026 06:01:07 GMT</pubDate>
       <description>Newly verified community added to SEO Masters &amp; Programmatic Growth Hub: The world's largest repository of solved Python questions, debugging threads, and code snippets.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Next.js GitHub Discussions (GitHub)</title>
-      <link>https://github.com/vercel/next.js/discussions</link>
-      <guid isPermaLink="false">https://seo-growth-hackers-hub.netlify.app/#seo-growth-hackers-hub-github-20261109-1-2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 06:47:50 GMT</pubDate>
-      <description>Newly verified community added to SEO Masters &amp; Programmatic Growth Hub: Active community discussions and RFCs on Next.js architectures, streaming SSR, and edge rendering.</description>
     </item>
   </channel>
 </rss>

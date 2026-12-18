@@ -1,5 +1,24 @@
 [
   {
+    "title": "The Coding Den WebDev Discord",
+    "platform": "Discord",
+    "category": "Developer Guild",
+    "memberCount": "110,000+ members",
+    "description": "Front-end and full-stack developers discussing fast modern web architecture (Next.js, Astro, Hugo) for SEO.",
+    "joinUrl": "https://discord.gg/code",
+    "tags": [
+      "webdev",
+      "discord",
+      "astro",
+      "nextjs"
+    ],
+    "id": "seo-growth-hackers-hub-discord-19",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "title": "Business & Growth Marketing Discord",
     "platform": "Discord",
     "category": "Search Marketing",
@@ -15,7 +34,7 @@
     "id": "seo-growth-hackers-hub-discord-18",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1276,24 +1295,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "The Coding Den WebDev Discord",
-    "platform": "Discord",
-    "category": "Developer Guild",
-    "memberCount": "110,000+ members",
-    "description": "Front-end and full-stack developers discussing fast modern web architecture (Next.js, Astro, Hugo) for SEO.",
-    "joinUrl": "https://discord.gg/code",
-    "tags": [
-      "webdev",
-      "discord",
-      "astro",
-      "nextjs"
-    ],
-    "id": "seo-growth-hackers-hub-discord-19",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Content Creators Discord Hub",
