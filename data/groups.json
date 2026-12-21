@@ -1,5 +1,24 @@
 [
   {
+    "title": "Content Creators Discord Hub",
+    "platform": "Discord",
+    "category": "Editorial SEO",
+    "memberCount": "50,000+ members",
+    "description": "Writers and publishers discussing E-E-A-T guidelines, topical depth, author schema, and content refresh cycles.",
+    "joinUrl": "https://discord.gg/creators",
+    "tags": [
+      "creators",
+      "discord",
+      "eeat",
+      "editorial"
+    ],
+    "id": "seo-growth-hackers-hub-discord-20",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "title": "The Coding Den WebDev Discord",
     "platform": "Discord",
     "category": "Developer Guild",
@@ -15,7 +34,7 @@
     "id": "seo-growth-hackers-hub-discord-19",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -1295,24 +1314,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Content Creators Discord Hub",
-    "platform": "Discord",
-    "category": "Editorial SEO",
-    "memberCount": "50,000+ members",
-    "description": "Writers and publishers discussing E-E-A-T guidelines, topical depth, author schema, and content refresh cycles.",
-    "joinUrl": "https://discord.gg/creators",
-    "tags": [
-      "creators",
-      "discord",
-      "eeat",
-      "editorial"
-    ],
-    "id": "seo-growth-hackers-hub-discord-20",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "SEO Masters Channel Telegram",
