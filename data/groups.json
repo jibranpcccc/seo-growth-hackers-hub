@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/startups Organic Distribution",
+    "platform": "Reddit",
+    "category": "Founders",
+    "memberCount": "1,850,000+ members",
+    "description": "Early-stage founders executing SEO strategies as their primary zero-cost customer acquisition engine.",
+    "joinUrl": "https://www.reddit.com/r/startups/",
+    "tags": [
+      "startups",
+      "organic",
+      "distribution",
+      "founders"
+    ],
+    "id": "seo-growth-hackers-hub-reddit-26",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "title": "Programmatic SEO Channel Telegram",
     "platform": "Telegram",
     "category": "Scale Strategies",
@@ -15,7 +34,7 @@
     "id": "seo-growth-hackers-hub-telegram-25",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1409,24 +1428,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/startups Organic Distribution",
-    "platform": "Reddit",
-    "category": "Founders",
-    "memberCount": "1,850,000+ members",
-    "description": "Early-stage founders executing SEO strategies as their primary zero-cost customer acquisition engine.",
-    "joinUrl": "https://www.reddit.com/r/startups/",
-    "tags": [
-      "startups",
-      "organic",
-      "distribution",
-      "founders"
-    ],
-    "id": "seo-growth-hackers-hub-reddit-26",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/SaaS Organic Inbound",
